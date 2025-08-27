@@ -1,0 +1,6 @@
+build_id:AAN355
+ADSP_QC_Release:ADSP.8953.2.8.2-00055
+MP_QC_Release:MPSS.TA.2.3.C1-103777
+RadioBoardType:radio
+RadioVariant:qc8953-2.3
+RadioBuildDate:1501260560
